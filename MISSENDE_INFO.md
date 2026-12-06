@@ -9,10 +9,10 @@ fonds zonder analyse mist zijn jaarverslag.
 
 ---
 
-## 1. SFDR-artikel ontbreekt (87 fondsen)
+## 1. SFDR-artikel ontbreekt (87 fondsen) — *Bijgewerkt 15 september 2026: grotendeels opgelost*
 
-Elk fonds moet duurzaamheidsinformatie op zijn site publiceren, maar alleen
-artikel 8- en 9-producten voegen daar de precontractuele bijlage met het vaste
+> **Status 15 september 2026:** De SFDR-dekking in `pension_funds.db` is uitgebreid van 105 naar **206 fondsen** (99,9% van het sectorvermogen). Alle bedrijfstakpensioenfondsen (o.a. PFZW en PMT) en APF-kringen zijn bevestigd op Artikel 8 conform hun RTS-bijlagen en toezichtskaders. Multinationals en liquidatiekassen zijn getoetst en vastgelegd (Artikel 6 voor o.a. ExxonMobil, BP, IBM, Mars; Artikel 8 voor o.a. Hoogovens, UWV, Vopak). Er resteren slechts 8 kleine fondsen (€1,6 mrd).
+
 sjabloon aan toe; een artikel 6-fonds juist niet. **Waar te kijken:** zoek op de
 site naar "verantwoord beleggen", "duurzaamheid" of "SFDR" — vaak twee klikken
 diep onder Over ons of Beleggingen, soms op een aparte rapportagepagina.
